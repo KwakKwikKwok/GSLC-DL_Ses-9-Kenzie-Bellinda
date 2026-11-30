@@ -61,7 +61,7 @@ This is a **univariate time-series regression** problem:
 ### Source
 - **Publisher:** EMT Madrid Open Data portal (`datos.emtmadrid.es`)
 - **Dataset:** Ridership by line and time band (*Demanda por línea y franja horaria*)
-- **File used:** `2026demdialineafranjaanual.csv` (≈ 23 MB, not included in this repository; download it from the EMT Madrid open data portal)
+- **File used:** `2026demdialineafranjaanual.csv` (≈ 23 MB, included in the `Dataset/` folder)
 
 ### Structure
 | Property | Value |
@@ -284,7 +284,7 @@ emt-madrid-lstm/
 ├── README.md                 # this documentation
 ├── LSTM_EMT_Madrid.ipynb     # notebook with code and outputs
 ├── requirements.txt          # Python libraries needed
-├── Dataset/                  # put the CSV here (not uploaded to GitHub)
+├── Dataset/                  # dataset CSV
 └── images/                   # charts used in this README
     ├── 01_passengers_by_time_band.png
     ├── 02_top10_lines.png
